@@ -34,7 +34,7 @@ These inputs still work as normal:
 
 To remove it, open the same *PowerPoint Add-ins* dialog, select **NoEnd** and click **Remove**.
 
-`NoEnd.ppam` was built without PowerPoint and has not been tested in it yet. Run the [test](#test) below before you rely on it in a live show.
+Run the [test](#test) below on your own computer before you rely on it in a live show.
 The settings are fixed in the ready-made file. To change them, use the script below.
 
 ## Install with the script
