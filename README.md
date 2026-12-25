@@ -23,7 +23,21 @@ These inputs still work as normal:
 - **Typing a slide number + Enter** to jump to a slide.
 - Drawing with the pen or eraser on the last slide.
 
-## Install
+## Install without PowerShell (ready-made add-in)
+
+[`NoEnd.ppam`](NoEnd.ppam) is the add-in already built from the unchanged sources in `src/`, so no script has to run.
+
+1. If you installed NoEnd with `install.cmd` before, run `uninstall.cmd` first. It removes every add-in named `NoEnd.ppam`, so don't run it after step 4.
+2. Download `NoEnd.ppam` and put it in a folder of its own.
+3. In PowerPoint, go to **File › Options › Trust Center › Trust Center Settings… › Trusted Locations › Add new location…** and pick that folder. Macros in a trusted location run without a prompt, so keep only files you trust there.
+4. Go to **File › Options › Add-ins**, choose *Manage: PowerPoint Add-ins* › **Go…** › **Add New…**, and pick `NoEnd.ppam`.
+
+To remove it, open the same *PowerPoint Add-ins* dialog, select **NoEnd** and click **Remove**.
+
+`NoEnd.ppam` was built without PowerPoint and has not been tested in it yet. Run the [test](#test) below before you rely on it in a live show.
+The settings are fixed in the ready-made file. To change them, use the script below.
+
+## Install with the script
 
 1. Copy this folder to the Windows PC.
 2. Close PowerPoint.
@@ -73,3 +87,7 @@ The settings are constants at the top of `src\modNoEnd.bas`. After changing them
    Each press should play the next animation. After the last one, nothing should happen.
 4. Press Page Up. It should undo the last animation.
 5. Press Esc. The show should close as normal.
+
+## Credits
+
+NoEnd was written by [mko1989](https://github.com/mko1989) ([original repository](https://github.com/mko1989/PPTnoEND)). This fork adds only the ready-made `NoEnd.ppam` and its install instructions.
